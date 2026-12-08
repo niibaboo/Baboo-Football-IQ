@@ -1,151 +1,5 @@
 [
   {
-    "league": "La Liga",
-    "match": "Sevilla FC vs M\u00e1laga",
-    "date": "2026-12-07 20:00 UTC",
-    "date_key": "2026-12-07",
-    "home_team": "Sevilla FC",
-    "away_team": "M\u00e1laga",
-    "home_form": {
-      "avg_scored": 1.6,
-      "avg_conceded": 1.2,
-      "total_avg": 2.8,
-      "form_str": "W-D-D-L-W",
-      "last5_goals": "8 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.0
-    },
-    "away_form": {
-      "avg_scored": 1.2,
-      "avg_conceded": 2.0,
-      "total_avg": 3.2,
-      "form_str": "L-L-L-L-D",
-      "last5_goals": "6 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 1.4
-    },
-    "home_pos": "5th (22pts)",
-    "away_pos": "20th (5pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.73,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 4
-    },
-    "exp_total": 2.98,
-    "exp_home": 1.85,
-    "exp_away": 1.13,
-    "over25": 57,
-    "over45": 18,
-    "btts": 57,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 10.6
-      },
-      {
-        "score": "2-1",
-        "pct": 9.8
-      },
-      {
-        "score": "1-0",
-        "pct": 9.4
-      },
-      {
-        "score": "2-0",
-        "pct": 8.7
-      },
-      {
-        "score": "3-1",
-        "pct": 6.1
-      }
-    ],
-    "exp_ht_total": 1.44,
-    "over05_ht": 76,
-    "over15_ht": 42,
-    "btts_fh": 15
-  },
-  {
-    "league": "Primeira Liga",
-    "match": "Alverca vs Moreirense",
-    "date": "2026-12-07 20:15 UTC",
-    "date_key": "2026-12-07",
-    "home_team": "Alverca",
-    "away_team": "Moreirense",
-    "home_form": {
-      "avg_scored": 1.4,
-      "avg_conceded": 1.0,
-      "total_avg": 2.4,
-      "form_str": "W-D-L-L-W",
-      "last5_goals": "7 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.6
-    },
-    "away_form": {
-      "avg_scored": 1.0,
-      "avg_conceded": 1.2,
-      "total_avg": 2.2,
-      "form_str": "L-L-W-W-L",
-      "last5_goals": "5 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 60,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.2
-    },
-    "home_pos": "10th (15pts)",
-    "away_pos": "12th (14pts)",
-    "h2h": {
-      "n_matches": 4,
-      "avg_goals": 3.25,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 0
-    },
-    "exp_total": 2.37,
-    "exp_home": 1.36,
-    "exp_away": 1.01,
-    "over25": 42,
-    "over45": 9,
-    "btts": 47,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 12.8
-      },
-      {
-        "score": "1-0",
-        "pct": 12.8
-      },
-      {
-        "score": "0-1",
-        "pct": 9.4
-      },
-      {
-        "score": "0-0",
-        "pct": 9.4
-      },
-      {
-        "score": "2-1",
-        "pct": 8.7
-      }
-    ],
-    "exp_ht_total": 0.86,
-    "over05_ht": 58,
-    "over15_ht": 21,
-    "btts_fh": 11
-  },
-  {
     "league": "Champions League",
     "match": "Viking vs Feyenoord",
     "date": "2026-12-08 17:45 UTC",
@@ -467,14 +321,14 @@
     },
     "exp_total": 2.25,
     "exp_home": 1.26,
-    "exp_away": 0.98,
+    "exp_away": 0.99,
     "over25": 39,
     "over45": 8,
     "btts": 45,
     "correct_scores": [
       {
         "score": "1-0",
-        "pct": 13.4
+        "pct": 13.3
       },
       {
         "score": "1-1",
@@ -482,7 +336,7 @@
       },
       {
         "score": "0-0",
-        "pct": 10.6
+        "pct": 10.5
       },
       {
         "score": "0-1",
@@ -497,6 +351,79 @@
     "over05_ht": 61,
     "over15_ht": 24,
     "btts_fh": 13
+  },
+  {
+    "league": "La Liga",
+    "match": "Elche vs Sevilla FC",
+    "date": "2026-12-11 20:00 UTC",
+    "date_key": "2026-12-11",
+    "home_team": "Elche",
+    "away_team": "Sevilla FC",
+    "home_form": {
+      "avg_scored": 0.6,
+      "avg_conceded": 1.8,
+      "total_avg": 2.4,
+      "form_str": "L-L-D-L-L",
+      "last5_goals": "3 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 60,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 2.4,
+      "avg_conceded": 1.4,
+      "total_avg": 3.8,
+      "form_str": "W-W-D-D-L",
+      "last5_goals": "12 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.0,
+      "avg_conceded_ht": 0.2
+    },
+    "home_pos": "19th (11pts)",
+    "away_pos": "5th (25pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.87,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 6
+    },
+    "exp_total": 3.15,
+    "exp_home": 0.88,
+    "exp_away": 2.27,
+    "over25": 61,
+    "over45": 21,
+    "btts": 53,
+    "correct_scores": [
+      {
+        "score": "0-2",
+        "pct": 11.0
+      },
+      {
+        "score": "0-1",
+        "pct": 9.7
+      },
+      {
+        "score": "1-2",
+        "pct": 9.7
+      },
+      {
+        "score": "1-1",
+        "pct": 8.6
+      },
+      {
+        "score": "0-3",
+        "pct": 8.3
+      }
+    ],
+    "exp_ht_total": 1.17,
+    "over05_ht": 69,
+    "over15_ht": 33,
+    "btts_fh": 12
   },
   {
     "league": "Bundesliga",
@@ -645,79 +572,6 @@
     "btts_fh": 21
   },
   {
-    "league": "La Liga",
-    "match": "Elche vs Sevilla FC",
-    "date": "2026-12-11 20:00 UTC",
-    "date_key": "2026-12-11",
-    "home_team": "Elche",
-    "away_team": "Sevilla FC",
-    "home_form": {
-      "avg_scored": 0.6,
-      "avg_conceded": 1.8,
-      "total_avg": 2.4,
-      "form_str": "L-L-D-L-L",
-      "last5_goals": "3 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 60,
-      "avg_scored_ht": 0.2,
-      "avg_conceded_ht": 0.8
-    },
-    "away_form": {
-      "avg_scored": 1.6,
-      "avg_conceded": 1.2,
-      "total_avg": 2.8,
-      "form_str": "W-D-D-L-W",
-      "last5_goals": "8 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.0
-    },
-    "home_pos": "19th (11pts)",
-    "away_pos": "5th (22pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.87,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 6
-    },
-    "exp_total": 2.61,
-    "exp_home": 0.83,
-    "exp_away": 1.78,
-    "over25": 48,
-    "over45": 12,
-    "btts": 47,
-    "correct_scores": [
-      {
-        "score": "0-1",
-        "pct": 13.1
-      },
-      {
-        "score": "0-2",
-        "pct": 11.7
-      },
-      {
-        "score": "1-1",
-        "pct": 10.9
-      },
-      {
-        "score": "1-2",
-        "pct": 9.7
-      },
-      {
-        "score": "0-0",
-        "pct": 7.4
-      }
-    ],
-    "exp_ht_total": 0.95,
-    "over05_ht": 61,
-    "over15_ht": 25,
-    "btts_fh": 8
-  },
-  {
     "league": "Primeira Liga",
     "match": "Acad. Viseu vs Arouca",
     "date": "2026-12-11 20:15 UTC",
@@ -757,16 +611,16 @@
       "away_wins": 0,
       "draws": 2
     },
-    "exp_total": 2.16,
-    "exp_home": 0.98,
-    "exp_away": 1.18,
+    "exp_total": 2.17,
+    "exp_home": 0.99,
+    "exp_away": 1.19,
     "over25": 37,
     "over45": 7,
-    "btts": 43,
+    "btts": 44,
     "correct_scores": [
       {
         "score": "0-1",
-        "pct": 13.6
+        "pct": 13.5
       },
       {
         "score": "1-1",
@@ -774,11 +628,11 @@
       },
       {
         "score": "0-0",
-        "pct": 11.5
+        "pct": 11.4
       },
       {
         "score": "1-0",
-        "pct": 11.3
+        "pct": 11.2
       },
       {
         "score": "0-2",
@@ -1196,15 +1050,15 @@
       "draws": 1
     },
     "exp_total": 3.27,
-    "exp_home": 0.83,
-    "exp_away": 2.44,
+    "exp_home": 0.84,
+    "exp_away": 2.43,
     "over25": 63,
     "over45": 23,
-    "btts": 51,
+    "btts": 52,
     "correct_scores": [
       {
         "score": "0-2",
-        "pct": 11.3
+        "pct": 11.2
       },
       {
         "score": "1-2",
@@ -1216,14 +1070,14 @@
       },
       {
         "score": "0-3",
-        "pct": 9.2
+        "pct": 9.1
       },
       {
         "score": "1-1",
-        "pct": 7.7
+        "pct": 7.8
       }
     ],
-    "exp_ht_total": 1.21,
+    "exp_ht_total": 1.2,
     "over05_ht": 70,
     "over15_ht": 34,
     "btts_fh": 6
@@ -1633,16 +1487,16 @@
       "away_wins": 0,
       "draws": 3
     },
-    "exp_total": 2.67,
-    "exp_home": 1.09,
-    "exp_away": 1.58,
+    "exp_total": 2.66,
+    "exp_home": 1.1,
+    "exp_away": 1.57,
     "over25": 50,
     "over45": 13,
     "btts": 53,
     "correct_scores": [
       {
         "score": "1-1",
-        "pct": 11.9
+        "pct": 12.0
       },
       {
         "score": "0-1",
@@ -1658,13 +1512,13 @@
       },
       {
         "score": "1-0",
-        "pct": 7.5
+        "pct": 7.6
       }
     ],
-    "exp_ht_total": 1.0,
-    "over05_ht": 63,
-    "over15_ht": 26,
-    "btts_fh": 15
+    "exp_ht_total": 1.03,
+    "over05_ht": 64,
+    "over15_ht": 28,
+    "btts_fh": 16
   },
   {
     "league": "Primeira Liga",
@@ -1706,38 +1560,38 @@
       "away_wins": 0,
       "draws": 4
     },
-    "exp_total": 2.59,
+    "exp_total": 2.6,
     "exp_home": 1.18,
     "exp_away": 1.42,
     "over25": 48,
     "over45": 12,
-    "btts": 52,
+    "btts": 53,
     "correct_scores": [
       {
         "score": "1-1",
-        "pct": 12.5
+        "pct": 12.4
       },
       {
         "score": "0-1",
-        "pct": 10.6
+        "pct": 10.5
       },
       {
         "score": "1-2",
-        "pct": 8.8
+        "pct": 8.9
       },
       {
         "score": "1-0",
-        "pct": 8.8
+        "pct": 8.7
       },
       {
         "score": "0-2",
         "pct": 7.5
       }
     ],
-    "exp_ht_total": 1.16,
+    "exp_ht_total": 1.17,
     "over05_ht": 69,
-    "over15_ht": 32,
-    "btts_fh": 16
+    "over15_ht": 33,
+    "btts_fh": 17
   },
   {
     "league": "Eredivisie",
@@ -1884,6 +1738,152 @@
     "over05_ht": 64,
     "over15_ht": 28,
     "btts_fh": 13
+  },
+  {
+    "league": "Primeira Liga",
+    "match": "Gil Vicente vs Sporting CP",
+    "date": "2026-12-12 20:30 UTC",
+    "date_key": "2026-12-12",
+    "home_team": "Gil Vicente",
+    "away_team": "Sporting CP",
+    "home_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 0.8,
+      "total_avg": 2.0,
+      "form_str": "L-W-W-D-L",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 60,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 1.2,
+      "total_avg": 2.6,
+      "form_str": "W-L-D-W-W",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.8
+    },
+    "home_pos": "6th (21pts)",
+    "away_pos": "3th (27pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.87,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 3
+    },
+    "exp_total": 2.29,
+    "exp_home": 1.22,
+    "exp_away": 1.07,
+    "over25": 40,
+    "over45": 8,
+    "btts": 46,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 13.2
+      },
+      {
+        "score": "1-0",
+        "pct": 12.3
+      },
+      {
+        "score": "0-1",
+        "pct": 10.8
+      },
+      {
+        "score": "0-0",
+        "pct": 10.1
+      },
+      {
+        "score": "2-1",
+        "pct": 8.1
+      }
+    ],
+    "exp_ht_total": 0.79,
+    "over05_ht": 55,
+    "over15_ht": 19,
+    "btts_fh": 11
+  },
+  {
+    "league": "La Liga",
+    "match": "Villarreal vs Rayo Vallecano",
+    "date": "2026-12-12 15:15 UTC",
+    "date_key": "2026-12-12",
+    "home_team": "Villarreal",
+    "away_team": "Rayo Vallecano",
+    "home_form": {
+      "avg_scored": 2.0,
+      "avg_conceded": 1.0,
+      "total_avg": 3.0,
+      "form_str": "W-W-W-L-W",
+      "last5_goals": "10 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.2
+    },
+    "away_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 0.6,
+      "total_avg": 1.8,
+      "form_str": "W-W-L-L-W",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.2
+    },
+    "home_pos": "7th (21pts)",
+    "away_pos": "13th (18pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.8,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 3
+    },
+    "exp_total": 2.26,
+    "exp_home": 1.18,
+    "exp_away": 1.08,
+    "over25": 39,
+    "over45": 8,
+    "btts": 46,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 13.3
+      },
+      {
+        "score": "1-0",
+        "pct": 12.3
+      },
+      {
+        "score": "0-1",
+        "pct": 11.3
+      },
+      {
+        "score": "0-0",
+        "pct": 10.4
+      },
+      {
+        "score": "2-1",
+        "pct": 7.8
+      }
+    ],
+    "exp_ht_total": 0.64,
+    "over05_ht": 47,
+    "over15_ht": 14,
+    "btts_fh": 7
   },
   {
     "league": "Ligue 1",
