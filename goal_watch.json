@@ -1,440 +1,75 @@
 [
   {
-    "league": "La Liga",
-    "match": "M\u00e1laga vs Bar\u00e7a",
-    "date": "2026-12-12 17:30 UTC",
-    "date_key": "2026-12-12",
-    "home_team": "M\u00e1laga",
-    "away_team": "Bar\u00e7a",
-    "home_form": {
-      "avg_scored": 1.0,
-      "avg_conceded": 3.8,
-      "total_avg": 4.8,
-      "form_str": "L-L-L-L-L",
-      "last5_goals": "5 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 2.0
-    },
-    "away_form": {
-      "avg_scored": 3.8,
-      "avg_conceded": 0.8,
-      "total_avg": 4.6,
-      "form_str": "W-W-W-W-W",
-      "last5_goals": "19 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 0,
-      "avg_scored_ht": 1.6,
-      "avg_conceded_ht": 0.2
-    },
-    "home_pos": "20th (5pts)",
-    "away_pos": "1th (48pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.67,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 3
-    },
-    "exp_total": 5.94,
-    "exp_home": 0.76,
-    "exp_away": 5.18,
-    "over25": 94,
-    "over45": 71,
-    "btts": 53,
-    "correct_scores": [
-      {
-        "score": "0-5",
-        "pct": 8.2
-      },
-      {
-        "score": "0-4",
-        "pct": 7.9
-      },
-      {
-        "score": "0-6",
-        "pct": 7.1
-      },
-      {
-        "score": "1-5",
-        "pct": 6.2
-      },
-      {
-        "score": "0-3",
-        "pct": 6.1
-      }
-    ],
-    "exp_ht_total": 2.94,
-    "over05_ht": 95,
-    "over15_ht": 79,
-    "btts_fh": 28
-  },
-  {
-    "league": "La Liga",
-    "match": "Real Betis vs Santander",
-    "date": "2026-12-12 20:00 UTC",
-    "date_key": "2026-12-12",
-    "home_team": "Real Betis",
-    "away_team": "Santander",
-    "home_form": {
-      "avg_scored": 1.8,
-      "avg_conceded": 1.4,
-      "total_avg": 3.2,
-      "form_str": "D-W-L-W-D",
-      "last5_goals": "9 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.4
-    },
-    "away_form": {
-      "avg_scored": 1.8,
-      "avg_conceded": 1.8,
-      "total_avg": 3.6,
-      "form_str": "L-W-W-W-L",
-      "last5_goals": "9 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 1.4
-    },
-    "home_pos": "4th (31pts)",
-    "away_pos": "10th (21pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.6,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 5
-    },
-    "exp_total": 3.35,
-    "exp_home": 1.81,
-    "exp_away": 1.54,
-    "over25": 65,
-    "over45": 25,
-    "btts": 66,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 9.8
-      },
-      {
-        "score": "2-1",
-        "pct": 8.8
-      },
-      {
-        "score": "1-2",
-        "pct": 7.5
-      },
-      {
-        "score": "2-2",
-        "pct": 6.8
-      },
-      {
-        "score": "1-0",
-        "pct": 6.3
-      }
-    ],
-    "exp_ht_total": 1.27,
-    "over05_ht": 72,
-    "over15_ht": 36,
-    "btts_fh": 21
-  },
-  {
-    "league": "La Liga",
-    "match": "Levante vs Alav\u00e9s",
-    "date": "2026-12-12 13:00 UTC",
-    "date_key": "2026-12-12",
-    "home_team": "Levante",
-    "away_team": "Alav\u00e9s",
+    "league": "Bundesliga",
+    "match": "Bayern vs Bremen",
+    "date": "2026-12-18 19:30 UTC",
+    "date_key": "2026-12-18",
+    "home_team": "Bayern",
+    "away_team": "Bremen",
     "home_form": {
       "avg_scored": 1.2,
-      "avg_conceded": 1.8,
-      "total_avg": 3.0,
-      "form_str": "D-L-L-D-D",
+      "avg_conceded": 2.0,
+      "total_avg": 3.2,
+      "form_str": "L-L-W-D-L",
       "last5_goals": "6 scored in last 5",
       "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.2
-    },
-    "away_form": {
-      "avg_scored": 2.0,
-      "avg_conceded": 1.4,
-      "total_avg": 3.4,
-      "form_str": "D-D-W-W-D",
-      "last5_goals": "10 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.8
-    },
-    "home_pos": "17th (13pts)",
-    "away_pos": "9th (21pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.53,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 4
-    },
-    "exp_total": 3.17,
-    "exp_home": 1.21,
-    "exp_away": 1.96,
-    "over25": 61,
-    "over45": 21,
-    "btts": 60,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 10.0
-      },
-      {
-        "score": "1-2",
-        "pct": 9.8
-      },
-      {
-        "score": "0-1",
-        "pct": 8.2
-      },
-      {
-        "score": "0-2",
-        "pct": 8.1
-      },
-      {
-        "score": "1-3",
-        "pct": 6.4
-      }
-    ],
-    "exp_ht_total": 1.04,
-    "over05_ht": 65,
-    "over15_ht": 28,
-    "btts_fh": 15
-  },
-  {
-    "league": "La Liga",
-    "match": "Villarreal vs Rayo Vallecano",
-    "date": "2026-12-12 15:15 UTC",
-    "date_key": "2026-12-12",
-    "home_team": "Villarreal",
-    "away_team": "Rayo Vallecano",
-    "home_form": {
-      "avg_scored": 2.4,
-      "avg_conceded": 0.8,
-      "total_avg": 3.2,
-      "form_str": "W-W-W-W-W",
-      "last5_goals": "12 scored in last 5",
-      "n_games": 5,
       "clean_sheet_pct": 40,
-      "blank_pct": 0,
+      "blank_pct": 20,
       "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.4
-    },
-    "away_form": {
-      "avg_scored": 0.6,
-      "avg_conceded": 1.8,
-      "total_avg": 2.4,
-      "form_str": "L-L-W-W-L",
-      "last5_goals": "3 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 60,
-      "avg_scored_ht": 0.2,
       "avg_conceded_ht": 0.8
-    },
-    "home_pos": "6th (24pts)",
-    "away_pos": "13th (18pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.73,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 3
-    },
-    "exp_total": 2.93,
-    "exp_home": 2.28,
-    "exp_away": 0.65,
-    "over25": 56,
-    "over45": 17,
-    "btts": 43,
-    "correct_scores": [
-      {
-        "score": "2-0",
-        "pct": 13.9
-      },
-      {
-        "score": "1-0",
-        "pct": 12.2
-      },
-      {
-        "score": "3-0",
-        "pct": 10.5
-      },
-      {
-        "score": "2-1",
-        "pct": 9.0
-      },
-      {
-        "score": "1-1",
-        "pct": 7.9
-      }
-    ],
-    "exp_ht_total": 1.1,
-    "over05_ht": 67,
-    "over15_ht": 30,
-    "btts_fh": 14
-  },
-  {
-    "league": "Eredivisie",
-    "match": "PSV vs Telstar",
-    "date": "2026-12-13 11:15 UTC",
-    "date_key": "2026-12-13",
-    "home_team": "PSV",
-    "away_team": "Telstar",
-    "home_form": {
-      "avg_scored": 2.4,
-      "avg_conceded": 1.6,
-      "total_avg": 4.0,
-      "form_str": "D-W-W-L-W",
-      "last5_goals": "12 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 0,
-      "avg_scored_ht": 1.4,
-      "avg_conceded_ht": 0.2
     },
     "away_form": {
       "avg_scored": 1.6,
       "avg_conceded": 1.8,
       "total_avg": 3.4,
-      "form_str": "D-L-L-D-W",
+      "form_str": "L-L-D-W-L",
       "last5_goals": "8 scored in last 5",
       "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 20,
-      "avg_scored_ht": 1.2,
-      "avg_conceded_ht": 1.2
-    },
-    "home_pos": "1th (35pts)",
-    "away_pos": "16th (11pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.87,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 6
-    },
-    "exp_total": 3.58,
-    "exp_home": 2.08,
-    "exp_away": 1.5,
-    "over25": 69,
-    "over45": 29,
-    "btts": 68,
-    "correct_scores": [
-      {
-        "score": "2-1",
-        "pct": 9.0
-      },
-      {
-        "score": "1-1",
-        "pct": 8.7
-      },
-      {
-        "score": "2-2",
-        "pct": 6.8
-      },
-      {
-        "score": "1-2",
-        "pct": 6.5
-      },
-      {
-        "score": "3-1",
-        "pct": 6.3
-      }
-    ],
-    "exp_ht_total": 2.0,
-    "over05_ht": 86,
-    "over15_ht": 59,
-    "btts_fh": 33
-  },
-  {
-    "league": "Primeira Liga",
-    "match": "Casa Pia vs CD Nacional",
-    "date": "2026-12-13 15:30 UTC",
-    "date_key": "2026-12-13",
-    "home_team": "Casa Pia",
-    "away_team": "CD Nacional",
-    "home_form": {
-      "avg_scored": 1.2,
-      "avg_conceded": 1.2,
-      "total_avg": 2.4,
-      "form_str": "D-D-D-L-W",
-      "last5_goals": "6 scored in last 5",
-      "n_games": 5,
       "clean_sheet_pct": 20,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.6
-    },
-    "away_form": {
-      "avg_scored": 0.8,
-      "avg_conceded": 1.2,
-      "total_avg": 2.0,
-      "form_str": "L-W-W-L-W",
-      "last5_goals": "4 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
       "blank_pct": 40,
       "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.4
+      "avg_conceded_ht": 0.8
     },
-    "home_pos": "16th (10pts)",
-    "away_pos": "13th (13pts)",
+    "home_pos": "4th (26pts)",
+    "away_pos": "7th (19pts)",
     "h2h": {
-      "n_matches": 10,
-      "avg_goals": 3.1,
+      "n_matches": 15,
+      "avg_goals": 3.53,
       "home_wins": 0,
       "away_wins": 0,
       "draws": 1
     },
-    "exp_total": 2.25,
-    "exp_home": 1.25,
-    "exp_away": 1.0,
-    "over25": 39,
-    "over45": 8,
-    "btts": 45,
+    "exp_total": 3.29,
+    "exp_home": 1.45,
+    "exp_away": 1.84,
+    "over25": 64,
+    "over45": 24,
+    "btts": 64,
     "correct_scores": [
       {
-        "score": "1-0",
-        "pct": 13.2
-      },
-      {
         "score": "1-1",
-        "pct": 13.2
+        "pct": 9.9
       },
       {
-        "score": "0-0",
-        "pct": 10.6
+        "score": "1-2",
+        "pct": 9.1
+      },
+      {
+        "score": "2-1",
+        "pct": 7.2
       },
       {
         "score": "0-1",
-        "pct": 10.6
+        "pct": 6.8
       },
       {
-        "score": "2-0",
-        "pct": 8.2
+        "score": "2-2",
+        "pct": 6.6
       }
     ],
-    "exp_ht_total": 1.03,
-    "over05_ht": 64,
-    "over15_ht": 28,
-    "btts_fh": 16
+    "exp_ht_total": 1.34,
+    "over05_ht": 74,
+    "over15_ht": 39,
+    "btts_fh": 23
   }
 ]
