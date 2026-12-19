@@ -1,151 +1,5 @@
 [
   {
-    "league": "Bundesliga",
-    "match": "Bayern vs Bremen",
-    "date": "2026-12-18 19:30 UTC",
-    "date_key": "2026-12-18",
-    "home_team": "Bayern",
-    "away_team": "Bremen",
-    "home_form": {
-      "avg_scored": 1.2,
-      "avg_conceded": 2.0,
-      "total_avg": 3.2,
-      "form_str": "L-L-W-D-L",
-      "last5_goals": "6 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.8
-    },
-    "away_form": {
-      "avg_scored": 1.6,
-      "avg_conceded": 1.8,
-      "total_avg": 3.4,
-      "form_str": "L-L-D-W-L",
-      "last5_goals": "8 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.8
-    },
-    "home_pos": "4th (26pts)",
-    "away_pos": "7th (19pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 3.53,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 1
-    },
-    "exp_total": 3.29,
-    "exp_home": 1.45,
-    "exp_away": 1.84,
-    "over25": 64,
-    "over45": 24,
-    "btts": 64,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 9.9
-      },
-      {
-        "score": "1-2",
-        "pct": 9.1
-      },
-      {
-        "score": "2-1",
-        "pct": 7.2
-      },
-      {
-        "score": "0-1",
-        "pct": 6.8
-      },
-      {
-        "score": "2-2",
-        "pct": 6.6
-      }
-    ],
-    "exp_ht_total": 1.34,
-    "over05_ht": 74,
-    "over15_ht": 39,
-    "btts_fh": 23
-  },
-  {
-    "league": "Eredivisie",
-    "match": "Telstar vs Willem II",
-    "date": "2026-12-18 19:00 UTC",
-    "date_key": "2026-12-18",
-    "home_team": "Telstar",
-    "away_team": "Willem II",
-    "home_form": {
-      "avg_scored": 1.0,
-      "avg_conceded": 2.2,
-      "total_avg": 3.2,
-      "form_str": "L-D-L-L-D",
-      "last5_goals": "5 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 1.4
-    },
-    "away_form": {
-      "avg_scored": 0.8,
-      "avg_conceded": 0.8,
-      "total_avg": 1.6,
-      "form_str": "D-W-D-L-D",
-      "last5_goals": "4 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.2
-    },
-    "home_pos": "16th (11pts)",
-    "away_pos": "18th (8pts)",
-    "h2h": {
-      "n_matches": 8,
-      "avg_goals": 4.0,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 1
-    },
-    "exp_total": 2.45,
-    "exp_home": 0.96,
-    "exp_away": 1.5,
-    "over25": 44,
-    "over45": 10,
-    "btts": 48,
-    "correct_scores": [
-      {
-        "score": "0-1",
-        "pct": 12.9
-      },
-      {
-        "score": "1-1",
-        "pct": 12.3
-      },
-      {
-        "score": "0-2",
-        "pct": 9.6
-      },
-      {
-        "score": "1-2",
-        "pct": 9.2
-      },
-      {
-        "score": "0-0",
-        "pct": 8.6
-      }
-    ],
-    "exp_ht_total": 1.31,
-    "over05_ht": 73,
-    "over15_ht": 38,
-    "btts_fh": 19
-  },
-  {
     "league": "La Liga",
     "match": "Bar\u00e7a vs Real Sociedad",
     "date": "2026-12-19 20:00 UTC",
@@ -219,6 +73,79 @@
     "btts_fh": 18
   },
   {
+    "league": "Bundesliga",
+    "match": "Augsburg vs SC Paderborn",
+    "date": "2026-12-19 14:30 UTC",
+    "date_key": "2026-12-19",
+    "home_team": "Augsburg",
+    "away_team": "SC Paderborn",
+    "home_form": {
+      "avg_scored": 2.6,
+      "avg_conceded": 2.0,
+      "total_avg": 4.6,
+      "form_str": "L-W-W-W-L",
+      "last5_goals": "13 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.4,
+      "avg_conceded_ht": 1.4
+    },
+    "away_form": {
+      "avg_scored": 2.2,
+      "avg_conceded": 2.4,
+      "total_avg": 4.6,
+      "form_str": "L-L-W-L-D",
+      "last5_goals": "11 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 1.0
+    },
+    "home_pos": "9th (18pts)",
+    "away_pos": "15th (13pts)",
+    "h2h": {
+      "n_matches": 13,
+      "avg_goals": 2.31,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 4
+    },
+    "exp_total": 4.61,
+    "exp_home": 2.58,
+    "exp_away": 2.03,
+    "over25": 84,
+    "over45": 49,
+    "btts": 80,
+    "correct_scores": [
+      {
+        "score": "2-2",
+        "pct": 6.8
+      },
+      {
+        "score": "2-1",
+        "pct": 6.7
+      },
+      {
+        "score": "3-2",
+        "pct": 5.9
+      },
+      {
+        "score": "3-1",
+        "pct": 5.8
+      },
+      {
+        "score": "1-2",
+        "pct": 5.3
+      }
+    ],
+    "exp_ht_total": 2.45,
+    "over05_ht": 91,
+    "over15_ht": 70,
+    "btts_fh": 50
+  },
+  {
     "league": "Eredivisie",
     "match": "Utrecht vs Heerenveen",
     "date": "2026-12-19 20:00 UTC",
@@ -258,35 +185,35 @@
       "away_wins": 0,
       "draws": 6
     },
-    "exp_total": 4.32,
+    "exp_total": 4.34,
     "exp_home": 1.33,
-    "exp_away": 3.0,
+    "exp_away": 3.01,
     "over25": 81,
-    "over45": 43,
+    "over45": 44,
     "btts": 70,
     "correct_scores": [
-      {
-        "score": "1-2",
-        "pct": 7.9
-      },
       {
         "score": "1-3",
         "pct": 7.9
       },
       {
-        "score": "0-2",
-        "pct": 6.0
+        "score": "1-2",
+        "pct": 7.9
+      },
+      {
+        "score": "1-4",
+        "pct": 5.9
       },
       {
         "score": "0-3",
         "pct": 5.9
       },
       {
-        "score": "1-4",
+        "score": "0-2",
         "pct": 5.9
       }
     ],
-    "exp_ht_total": 1.17,
+    "exp_ht_total": 1.18,
     "over05_ht": 69,
     "over15_ht": 33,
     "btts_fh": 19
@@ -331,11 +258,11 @@
       "away_wins": 0,
       "draws": 4
     },
-    "exp_total": 3.76,
-    "exp_home": 1.32,
-    "exp_away": 2.44,
-    "over25": 72,
-    "over45": 32,
+    "exp_total": 3.78,
+    "exp_home": 1.33,
+    "exp_away": 2.45,
+    "over25": 73,
+    "over45": 33,
     "btts": 67,
     "correct_scores": [
       {
@@ -343,11 +270,11 @@
         "pct": 9.1
       },
       {
-        "score": "1-1",
-        "pct": 7.5
+        "score": "1-3",
+        "pct": 7.4
       },
       {
-        "score": "1-3",
+        "score": "1-1",
         "pct": 7.4
       },
       {
@@ -359,9 +286,9 @@
         "pct": 6.0
       }
     ],
-    "exp_ht_total": 1.59,
+    "exp_ht_total": 1.6,
     "over05_ht": 80,
-    "over15_ht": 47,
+    "over15_ht": 48,
     "btts_fh": 30
   },
   {
@@ -404,12 +331,12 @@
       "away_wins": 0,
       "draws": 6
     },
-    "exp_total": 3.53,
-    "exp_home": 1.28,
-    "exp_away": 2.25,
+    "exp_total": 3.52,
+    "exp_home": 1.27,
+    "exp_away": 2.26,
     "over25": 68,
     "over45": 28,
-    "btts": 65,
+    "btts": 64,
     "correct_scores": [
       {
         "score": "1-2",
@@ -421,20 +348,20 @@
       },
       {
         "score": "0-2",
-        "pct": 7.4
+        "pct": 7.5
       },
       {
         "score": "1-3",
-        "pct": 7.1
+        "pct": 7.2
       },
       {
         "score": "0-1",
-        "pct": 6.6
+        "pct": 6.7
       }
     ],
-    "exp_ht_total": 2.11,
+    "exp_ht_total": 2.12,
     "over05_ht": 88,
-    "over15_ht": 62,
+    "over15_ht": 63,
     "btts_fh": 30
   },
   {
@@ -477,8 +404,8 @@
       "away_wins": 0,
       "draws": 1
     },
-    "exp_total": 3.42,
-    "exp_home": 1.86,
+    "exp_total": 3.41,
+    "exp_home": 1.85,
     "exp_away": 1.56,
     "over25": 66,
     "over45": 26,
@@ -541,7 +468,7 @@
       "avg_scored_ht": 1.0,
       "avg_conceded_ht": 0.8
     },
-    "home_pos": "2th (28pts)",
+    "home_pos": "3th (28pts)",
     "away_pos": "6th (20pts)",
     "h2h": {
       "n_matches": 15,
@@ -571,7 +498,7 @@
       },
       {
         "score": "1-0",
-        "pct": 8.0
+        "pct": 8.1
       },
       {
         "score": "3-1",
@@ -980,7 +907,7 @@
       "avg_conceded_ht": 1.6
     },
     "home_pos": "7th (24pts)",
-    "away_pos": "15th (13pts)",
+    "away_pos": "16th (13pts)",
     "h2h": {
       "n_matches": 15,
       "avg_goals": 2.87,
@@ -988,8 +915,8 @@
       "away_wins": 0,
       "draws": 6
     },
-    "exp_total": 2.78,
-    "exp_home": 1.66,
+    "exp_total": 2.79,
+    "exp_home": 1.67,
     "exp_away": 1.12,
     "over25": 53,
     "over45": 15,
@@ -1001,7 +928,7 @@
       },
       {
         "score": "1-0",
-        "pct": 10.3
+        "pct": 10.2
       },
       {
         "score": "2-1",
@@ -1009,7 +936,7 @@
       },
       {
         "score": "2-0",
-        "pct": 8.6
+        "pct": 8.5
       },
       {
         "score": "0-1",
@@ -1387,6 +1314,79 @@
     "btts_fh": 21
   },
   {
+    "league": "Eredivisie",
+    "match": "NEC vs Den Haag",
+    "date": "2026-12-20 11:15 UTC",
+    "date_key": "2026-12-20",
+    "home_team": "NEC",
+    "away_team": "Den Haag",
+    "home_form": {
+      "avg_scored": 1.6,
+      "avg_conceded": 1.4,
+      "total_avg": 3.0,
+      "form_str": "W-W-L-L-W",
+      "last5_goals": "8 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 1.8,
+      "total_avg": 3.0,
+      "form_str": "D-L-L-W-L",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 60,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 1.2
+    },
+    "home_pos": "9th (20pts)",
+    "away_pos": "17th (10pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.73,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 4
+    },
+    "exp_total": 2.87,
+    "exp_home": 1.65,
+    "exp_away": 1.22,
+    "over25": 55,
+    "over45": 16,
+    "btts": 57,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 11.4
+      },
+      {
+        "score": "2-1",
+        "pct": 9.4
+      },
+      {
+        "score": "1-0",
+        "pct": 9.4
+      },
+      {
+        "score": "2-0",
+        "pct": 7.7
+      },
+      {
+        "score": "1-2",
+        "pct": 6.9
+      }
+    ],
+    "exp_ht_total": 1.85,
+    "over05_ht": 84,
+    "over15_ht": 55,
+    "btts_fh": 31
+  },
+  {
     "league": "Primeira Liga",
     "match": "CD Nacional vs Moreirense",
     "date": "2026-12-20 15:30 UTC",
@@ -1458,5 +1458,297 @@
     "over05_ht": 61,
     "over15_ht": 24,
     "btts_fh": 14
+  },
+  {
+    "league": "Ligue 1",
+    "match": "Troyes vs Stade Rennais",
+    "date": "2027-01-02 20:00 UTC",
+    "date_key": "2027-01-02",
+    "home_team": "Troyes",
+    "away_team": "Stade Rennais",
+    "home_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 1.6,
+      "total_avg": 2.8,
+      "form_str": "W-L-L-W-L",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 1.0
+    },
+    "away_form": {
+      "avg_scored": 2.4,
+      "avg_conceded": 2.2,
+      "total_avg": 4.6,
+      "form_str": "W-W-L-D-L",
+      "last5_goals": "12 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 1.2
+    },
+    "home_pos": "14th (14pts)",
+    "away_pos": "6th (23pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.13,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 6
+    },
+    "exp_total": 3.77,
+    "exp_home": 1.66,
+    "exp_away": 2.11,
+    "over25": 73,
+    "over45": 33,
+    "btts": 71,
+    "correct_scores": [
+      {
+        "score": "1-2",
+        "pct": 8.5
+      },
+      {
+        "score": "1-1",
+        "pct": 8.1
+      },
+      {
+        "score": "2-2",
+        "pct": 7.1
+      },
+      {
+        "score": "2-1",
+        "pct": 6.7
+      },
+      {
+        "score": "1-3",
+        "pct": 6.0
+      }
+    ],
+    "exp_ht_total": 1.98,
+    "over05_ht": 86,
+    "over15_ht": 59,
+    "btts_fh": 37
+  },
+  {
+    "league": "Ligue 1",
+    "match": "Monaco vs Nice",
+    "date": "2027-01-02 20:00 UTC",
+    "date_key": "2027-01-02",
+    "home_team": "Monaco",
+    "away_team": "Nice",
+    "home_form": {
+      "avg_scored": 1.8,
+      "avg_conceded": 1.6,
+      "total_avg": 3.4,
+      "form_str": "L-W-W-D-D",
+      "last5_goals": "9 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 1.0
+    },
+    "away_form": {
+      "avg_scored": 1.8,
+      "avg_conceded": 1.4,
+      "total_avg": 3.2,
+      "form_str": "L-L-W-L-W",
+      "last5_goals": "9 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.8
+    },
+    "home_pos": "5th (23pts)",
+    "away_pos": "11th (20pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.67,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 3
+    },
+    "exp_total": 3.29,
+    "exp_home": 1.57,
+    "exp_away": 1.72,
+    "over25": 64,
+    "over45": 24,
+    "btts": 65,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 10.1
+      },
+      {
+        "score": "1-2",
+        "pct": 8.6
+      },
+      {
+        "score": "2-1",
+        "pct": 7.9
+      },
+      {
+        "score": "2-2",
+        "pct": 6.8
+      },
+      {
+        "score": "0-1",
+        "pct": 6.4
+      }
+    ],
+    "exp_ht_total": 1.76,
+    "over05_ht": 83,
+    "over15_ht": 53,
+    "btts_fh": 34
+  },
+  {
+    "league": "Ligue 1",
+    "match": "Toulouse vs Angers SCO",
+    "date": "2027-01-02 20:00 UTC",
+    "date_key": "2027-01-02",
+    "home_team": "Toulouse",
+    "away_team": "Angers SCO",
+    "home_form": {
+      "avg_scored": 1.6,
+      "avg_conceded": 1.4,
+      "total_avg": 3.0,
+      "form_str": "D-L-W-D-W",
+      "last5_goals": "8 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 0.8,
+      "avg_conceded": 2.6,
+      "total_avg": 3.4,
+      "form_str": "W-L-L-L-L",
+      "last5_goals": "4 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.6
+    },
+    "home_pos": "12th (18pts)",
+    "away_pos": "17th (11pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.13,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 4
+    },
+    "exp_total": 3.15,
+    "exp_home": 2.18,
+    "exp_away": 0.97,
+    "over25": 61,
+    "over45": 21,
+    "btts": 55,
+    "correct_scores": [
+      {
+        "score": "2-0",
+        "pct": 10.2
+      },
+      {
+        "score": "2-1",
+        "pct": 9.9
+      },
+      {
+        "score": "1-0",
+        "pct": 9.4
+      },
+      {
+        "score": "1-1",
+        "pct": 9.1
+      },
+      {
+        "score": "3-0",
+        "pct": 7.4
+      }
+    ],
+    "exp_ht_total": 1.15,
+    "over05_ht": 68,
+    "over15_ht": 32,
+    "btts_fh": 18
+  },
+  {
+    "league": "Ligue 1",
+    "match": "Brest vs Marseille",
+    "date": "2027-01-02 16:00 UTC",
+    "date_key": "2027-01-02",
+    "home_team": "Brest",
+    "away_team": "Marseille",
+    "home_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 1.0,
+      "total_avg": 2.4,
+      "form_str": "L-L-W-W-W",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 60,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 1.8,
+      "avg_conceded": 1.0,
+      "total_avg": 2.8,
+      "form_str": "W-W-W-L-W",
+      "last5_goals": "9 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.4,
+      "avg_conceded_ht": 0.4
+    },
+    "home_pos": "9th (21pts)",
+    "away_pos": "2th (27pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 1
+    },
+    "exp_total": 2.58,
+    "exp_home": 1.19,
+    "exp_away": 1.4,
+    "over25": 48,
+    "over45": 12,
+    "btts": 52,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 12.5
+      },
+      {
+        "score": "0-1",
+        "pct": 10.5
+      },
+      {
+        "score": "1-0",
+        "pct": 9.0
+      },
+      {
+        "score": "1-2",
+        "pct": 8.7
+      },
+      {
+        "score": "0-0",
+        "pct": 7.5
+      }
+    ],
+    "exp_ht_total": 1.37,
+    "over05_ht": 75,
+    "over15_ht": 40,
+    "btts_fh": 24
   }
 ]
