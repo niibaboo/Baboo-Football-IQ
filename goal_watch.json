@@ -1,297 +1,5 @@
 [
   {
-    "league": "Premier League",
-    "match": "Chelsea vs Aston Villa",
-    "date": "2026-12-21 20:00 UTC",
-    "date_key": "2026-12-21",
-    "home_team": "Chelsea",
-    "away_team": "Aston Villa",
-    "home_form": {
-      "avg_scored": 2.2,
-      "avg_conceded": 2.2,
-      "total_avg": 4.4,
-      "form_str": "D-W-W-L-L",
-      "last5_goals": "11 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 0,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.4
-    },
-    "away_form": {
-      "avg_scored": 2.8,
-      "avg_conceded": 1.4,
-      "total_avg": 4.2,
-      "form_str": "W-D-D-W-D",
-      "last5_goals": "14 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 0,
-      "avg_scored_ht": 1.0,
-      "avg_conceded_ht": 1.0
-    },
-    "home_pos": "9th (23pts)",
-    "away_pos": "11th (22pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 3.2,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 3
-    },
-    "exp_total": 4.7,
-    "exp_home": 1.8,
-    "exp_away": 2.9,
-    "over25": 85,
-    "over45": 51,
-    "btts": 79,
-    "correct_scores": [
-      {
-        "score": "1-2",
-        "pct": 6.9
-      },
-      {
-        "score": "1-3",
-        "pct": 6.7
-      },
-      {
-        "score": "2-2",
-        "pct": 6.2
-      },
-      {
-        "score": "2-3",
-        "pct": 6.0
-      },
-      {
-        "score": "1-4",
-        "pct": 4.8
-      }
-    ],
-    "exp_ht_total": 1.45,
-    "over05_ht": 77,
-    "over15_ht": 43,
-    "btts_fh": 26
-  },
-  {
-    "league": "Primeira Liga",
-    "match": "Famalic\u00e3o vs Porto",
-    "date": "2026-12-21 20:45 UTC",
-    "date_key": "2026-12-21",
-    "home_team": "Famalic\u00e3o",
-    "away_team": "Porto",
-    "home_form": {
-      "avg_scored": 1.2,
-      "avg_conceded": 2.0,
-      "total_avg": 3.2,
-      "form_str": "D-W-L-W-L",
-      "last5_goals": "6 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.6
-    },
-    "away_form": {
-      "avg_scored": 2.0,
-      "avg_conceded": 1.0,
-      "total_avg": 3.0,
-      "form_str": "W-W-D-W-W",
-      "last5_goals": "10 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 0,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.2
-    },
-    "home_pos": "10th (17pts)",
-    "away_pos": "1th (40pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 3.73,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 3
-    },
-    "exp_total": 3.39,
-    "exp_home": 1.07,
-    "exp_away": 2.32,
-    "over25": 66,
-    "over45": 25,
-    "btts": 59,
-    "correct_scores": [
-      {
-        "score": "1-2",
-        "pct": 9.7
-      },
-      {
-        "score": "0-2",
-        "pct": 9.1
-      },
-      {
-        "score": "1-1",
-        "pct": 8.3
-      },
-      {
-        "score": "0-1",
-        "pct": 7.8
-      },
-      {
-        "score": "1-3",
-        "pct": 7.5
-      }
-    ],
-    "exp_ht_total": 0.98,
-    "over05_ht": 62,
-    "over15_ht": 26,
-    "btts_fh": 12
-  },
-  {
-    "league": "La Liga",
-    "match": "Athletic vs Real Betis",
-    "date": "2026-12-21 20:00 UTC",
-    "date_key": "2026-12-21",
-    "home_team": "Athletic",
-    "away_team": "Real Betis",
-    "home_form": {
-      "avg_scored": 2.2,
-      "avg_conceded": 1.2,
-      "total_avg": 3.4,
-      "form_str": "D-W-D-W-L",
-      "last5_goals": "11 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 20,
-      "avg_scored_ht": 1.2,
-      "avg_conceded_ht": 0.4
-    },
-    "away_form": {
-      "avg_scored": 1.8,
-      "avg_conceded": 1.4,
-      "total_avg": 3.2,
-      "form_str": "D-D-W-L-W",
-      "last5_goals": "9 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.6
-    },
-    "home_pos": "8th (24pts)",
-    "away_pos": "4th (31pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.73,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 4
-    },
-    "exp_total": 3.22,
-    "exp_home": 1.8,
-    "exp_away": 1.42,
-    "over25": 62,
-    "over45": 22,
-    "btts": 63,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 10.2
-      },
-      {
-        "score": "2-1",
-        "pct": 9.2
-      },
-      {
-        "score": "1-2",
-        "pct": 7.3
-      },
-      {
-        "score": "1-0",
-        "pct": 7.2
-      },
-      {
-        "score": "2-2",
-        "pct": 6.5
-      }
-    ],
-    "exp_ht_total": 1.27,
-    "over05_ht": 72,
-    "over15_ht": 36,
-    "btts_fh": 18
-  },
-  {
-    "league": "Primeira Liga",
-    "match": "Rio Ave vs SL Benfica",
-    "date": "2026-12-21 18:45 UTC",
-    "date_key": "2026-12-21",
-    "home_team": "Rio Ave",
-    "away_team": "SL Benfica",
-    "home_form": {
-      "avg_scored": 1.0,
-      "avg_conceded": 1.2,
-      "total_avg": 2.2,
-      "form_str": "W-D-D-L-L",
-      "last5_goals": "5 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.8,
-      "avg_conceded_ht": 0.2
-    },
-    "away_form": {
-      "avg_scored": 3.0,
-      "avg_conceded": 0.8,
-      "total_avg": 3.8,
-      "form_str": "W-W-W-W-W",
-      "last5_goals": "15 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 60,
-      "blank_pct": 0,
-      "avg_scored_ht": 1.0,
-      "avg_conceded_ht": 0.0
-    },
-    "home_pos": "15th (12pts)",
-    "away_pos": "2th (37pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 3.6,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 2
-    },
-    "exp_total": 3.13,
-    "exp_home": 0.86,
-    "exp_away": 2.27,
-    "over25": 61,
-    "over45": 21,
-    "btts": 52,
-    "correct_scores": [
-      {
-        "score": "0-2",
-        "pct": 11.2
-      },
-      {
-        "score": "0-1",
-        "pct": 9.9
-      },
-      {
-        "score": "1-2",
-        "pct": 9.7
-      },
-      {
-        "score": "1-1",
-        "pct": 8.5
-      },
-      {
-        "score": "0-3",
-        "pct": 8.5
-      }
-    ],
-    "exp_ht_total": 0.77,
-    "over05_ht": 54,
-    "over15_ht": 18,
-    "btts_fh": 9
-  },
-  {
     "league": "Primeira Liga",
     "match": "Sporting CP vs Estoril Praia",
     "date": "2026-12-22 20:45 UTC",
@@ -331,12 +39,12 @@
       "away_wins": 0,
       "draws": 0
     },
-    "exp_total": 3.14,
-    "exp_home": 2.22,
+    "exp_total": 3.12,
+    "exp_home": 2.2,
     "exp_away": 0.92,
-    "over25": 61,
+    "over25": 60,
     "over45": 21,
-    "btts": 54,
+    "btts": 53,
     "correct_scores": [
       {
         "score": "2-0",
@@ -348,7 +56,7 @@
       },
       {
         "score": "1-0",
-        "pct": 9.6
+        "pct": 9.7
       },
       {
         "score": "1-1",
@@ -404,20 +112,20 @@
       "away_wins": 0,
       "draws": 2
     },
-    "exp_total": 2.95,
-    "exp_home": 1.92,
-    "exp_away": 1.03,
-    "over25": 57,
-    "over45": 18,
-    "btts": 55,
+    "exp_total": 2.92,
+    "exp_home": 1.9,
+    "exp_away": 1.02,
+    "over25": 56,
+    "over45": 17,
+    "btts": 54,
     "correct_scores": [
       {
         "score": "1-1",
-        "pct": 10.3
+        "pct": 10.4
       },
       {
         "score": "1-0",
-        "pct": 10.0
+        "pct": 10.2
       },
       {
         "score": "2-1",
@@ -429,86 +137,13 @@
       },
       {
         "score": "3-1",
-        "pct": 6.4
+        "pct": 6.3
       }
     ],
-    "exp_ht_total": 0.79,
+    "exp_ht_total": 0.8,
     "over05_ht": 55,
     "over15_ht": 19,
     "btts_fh": 9
-  },
-  {
-    "league": "Premier League",
-    "match": "Aston Villa vs Leeds United",
-    "date": "2026-12-26 12:30 UTC",
-    "date_key": "2026-12-26",
-    "home_team": "Aston Villa",
-    "away_team": "Leeds United",
-    "home_form": {
-      "avg_scored": 2.8,
-      "avg_conceded": 1.4,
-      "total_avg": 4.2,
-      "form_str": "W-D-D-W-D",
-      "last5_goals": "14 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 20,
-      "blank_pct": 0,
-      "avg_scored_ht": 1.0,
-      "avg_conceded_ht": 1.0
-    },
-    "away_form": {
-      "avg_scored": 1.6,
-      "avg_conceded": 0.6,
-      "total_avg": 2.2,
-      "form_str": "W-D-W-L-W",
-      "last5_goals": "8 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 60,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.6,
-      "avg_conceded_ht": 0.4
-    },
-    "home_pos": "11th (22pts)",
-    "away_pos": "5th (27pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.47,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 6
-    },
-    "exp_total": 2.9,
-    "exp_home": 1.42,
-    "exp_away": 1.48,
-    "over25": 55,
-    "over45": 17,
-    "btts": 59,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 11.5
-      },
-      {
-        "score": "1-2",
-        "pct": 8.5
-      },
-      {
-        "score": "2-1",
-        "pct": 8.2
-      },
-      {
-        "score": "0-1",
-        "pct": 8.1
-      },
-      {
-        "score": "1-0",
-        "pct": 7.8
-      }
-    ],
-    "exp_ht_total": 1.45,
-    "over05_ht": 77,
-    "over15_ht": 43,
-    "btts_fh": 26
   },
   {
     "league": "Premier League",
@@ -550,11 +185,11 @@
       "away_wins": 0,
       "draws": 2
     },
-    "exp_total": 2.88,
-    "exp_home": 1.38,
+    "exp_total": 2.89,
+    "exp_home": 1.39,
     "exp_away": 1.5,
     "over25": 55,
-    "over45": 16,
+    "over45": 17,
     "btts": 58,
     "correct_scores": [
       {
@@ -582,6 +217,152 @@
     "over05_ht": 78,
     "over15_ht": 44,
     "btts_fh": 28
+  },
+  {
+    "league": "Premier League",
+    "match": "Aston Villa vs Leeds United",
+    "date": "2026-12-26 12:30 UTC",
+    "date_key": "2026-12-26",
+    "home_team": "Aston Villa",
+    "away_team": "Leeds United",
+    "home_form": {
+      "avg_scored": 2.8,
+      "avg_conceded": 1.0,
+      "total_avg": 3.8,
+      "form_str": "W-W-D-D-W",
+      "last5_goals": "14 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.0,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 1.6,
+      "avg_conceded": 0.6,
+      "total_avg": 2.2,
+      "form_str": "W-D-W-L-W",
+      "last5_goals": "8 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 60,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.4
+    },
+    "home_pos": "7th (25pts)",
+    "away_pos": "5th (27pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.47,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 6
+    },
+    "exp_total": 2.68,
+    "exp_home": 1.45,
+    "exp_away": 1.24,
+    "over25": 50,
+    "over45": 13,
+    "btts": 54,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 12.2
+      },
+      {
+        "score": "1-0",
+        "pct": 9.9
+      },
+      {
+        "score": "2-1",
+        "pct": 8.8
+      },
+      {
+        "score": "0-1",
+        "pct": 8.5
+      },
+      {
+        "score": "1-2",
+        "pct": 7.6
+      }
+    ],
+    "exp_ht_total": 1.35,
+    "over05_ht": 74,
+    "over15_ht": 39,
+    "btts_fh": 24
+  },
+  {
+    "league": "Premier League",
+    "match": "Tottenham vs Bournemouth",
+    "date": "2026-12-26 15:00 UTC",
+    "date_key": "2026-12-26",
+    "home_team": "Tottenham",
+    "away_team": "Bournemouth",
+    "home_form": {
+      "avg_scored": 1.0,
+      "avg_conceded": 1.2,
+      "total_avg": 2.2,
+      "form_str": "L-L-D-D-W",
+      "last5_goals": "5 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 0.8,
+      "avg_conceded": 1.6,
+      "total_avg": 2.4,
+      "form_str": "D-L-L-D-W",
+      "last5_goals": "4 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.6
+    },
+    "home_pos": "12th (20pts)",
+    "away_pos": "11th (23pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2
+    },
+    "exp_total": 2.34,
+    "exp_home": 1.34,
+    "exp_away": 1.0,
+    "over25": 41,
+    "over45": 9,
+    "btts": 47,
+    "correct_scores": [
+      {
+        "score": "1-0",
+        "pct": 13.0
+      },
+      {
+        "score": "1-1",
+        "pct": 12.9
+      },
+      {
+        "score": "0-0",
+        "pct": 9.7
+      },
+      {
+        "score": "0-1",
+        "pct": 9.6
+      },
+      {
+        "score": "2-0",
+        "pct": 8.7
+      }
+    ],
+    "exp_ht_total": 1.17,
+    "over05_ht": 69,
+    "over15_ht": 33,
+    "btts_fh": 19
   },
   {
     "league": "Premier League",
@@ -623,16 +404,16 @@
       "away_wins": 0,
       "draws": 6
     },
-    "exp_total": 2.22,
+    "exp_total": 2.23,
     "exp_home": 0.58,
-    "exp_away": 1.64,
-    "over25": 38,
-    "over45": 7,
+    "exp_away": 1.65,
+    "over25": 39,
+    "over45": 8,
     "btts": 36,
     "correct_scores": [
       {
         "score": "0-1",
-        "pct": 17.8
+        "pct": 17.7
       },
       {
         "score": "0-2",
@@ -655,6 +436,152 @@
     "over05_ht": 60,
     "over15_ht": 23,
     "btts_fh": 13
+  },
+  {
+    "league": "Primeira Liga",
+    "match": "Santa Clara vs Amadora",
+    "date": "2026-12-27 15:30 UTC",
+    "date_key": "2026-12-27",
+    "home_team": "Santa Clara",
+    "away_team": "Amadora",
+    "home_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 1.4,
+      "total_avg": 2.6,
+      "form_str": "D-L-D-W-L",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.2
+    },
+    "away_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 1.6,
+      "total_avg": 3.0,
+      "form_str": "D-L-W-D-L",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.8
+    },
+    "home_pos": "4th (26pts)",
+    "away_pos": "14th (15pts)",
+    "h2h": {
+      "n_matches": 6,
+      "avg_goals": 0.67,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 4
+    },
+    "exp_total": 2.47,
+    "exp_home": 1.23,
+    "exp_away": 1.24,
+    "over25": 45,
+    "over45": 10,
+    "btts": 50,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 12.9
+      },
+      {
+        "score": "0-1",
+        "pct": 10.5
+      },
+      {
+        "score": "1-0",
+        "pct": 10.4
+      },
+      {
+        "score": "0-0",
+        "pct": 8.4
+      },
+      {
+        "score": "1-2",
+        "pct": 8.0
+      }
+    ],
+    "exp_ht_total": 0.91,
+    "over05_ht": 60,
+    "over15_ht": 23,
+    "btts_fh": 13
+  },
+  {
+    "league": "Primeira Liga",
+    "match": "Mar\u00edtimo vs Braga",
+    "date": "2026-12-28 18:00 UTC",
+    "date_key": "2026-12-28",
+    "home_team": "Mar\u00edtimo",
+    "away_team": "Braga",
+    "home_form": {
+      "avg_scored": 1.0,
+      "avg_conceded": 2.0,
+      "total_avg": 3.0,
+      "form_str": "D-L-L-L-L",
+      "last5_goals": "5 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 2.0,
+      "avg_conceded": 1.2,
+      "total_avg": 3.2,
+      "form_str": "L-W-D-W-W",
+      "last5_goals": "10 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.6
+    },
+    "home_pos": "17th (9pts)",
+    "away_pos": "7th (21pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.6,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2
+    },
+    "exp_total": 3.19,
+    "exp_home": 1.01,
+    "exp_away": 2.18,
+    "over25": 62,
+    "over45": 22,
+    "btts": 56,
+    "correct_scores": [
+      {
+        "score": "1-2",
+        "pct": 9.9
+      },
+      {
+        "score": "0-2",
+        "pct": 9.8
+      },
+      {
+        "score": "1-1",
+        "pct": 9.1
+      },
+      {
+        "score": "0-1",
+        "pct": 9.0
+      },
+      {
+        "score": "1-3",
+        "pct": 7.2
+      }
+    ],
+    "exp_ht_total": 1.14,
+    "over05_ht": 68,
+    "over15_ht": 32,
+    "btts_fh": 19
   },
   {
     "league": "La Liga",
@@ -724,7 +651,7 @@
         "pct": 6.3
       }
     ],
-    "exp_ht_total": 1.62,
+    "exp_ht_total": 1.61,
     "over05_ht": 80,
     "over15_ht": 48,
     "btts_fh": 28
@@ -979,7 +906,7 @@
       "avg_scored_ht": 0.6,
       "avg_conceded_ht": 0.8
     },
-    "home_pos": "7th (25pts)",
+    "home_pos": "8th (25pts)",
     "away_pos": "14th (19pts)",
     "h2h": {
       "n_matches": 15,
@@ -988,10 +915,10 @@
       "away_wins": 0,
       "draws": 1
     },
-    "exp_total": 3.09,
-    "exp_home": 1.31,
+    "exp_total": 3.08,
+    "exp_home": 1.3,
     "exp_away": 1.78,
-    "over25": 60,
+    "over25": 59,
     "over45": 20,
     "btts": 61,
     "correct_scores": [
@@ -1009,7 +936,7 @@
       },
       {
         "score": "0-2",
-        "pct": 7.2
+        "pct": 7.3
       },
       {
         "score": "2-1",
@@ -1166,5 +1093,78 @@
     "over05_ht": 75,
     "over15_ht": 40,
     "btts_fh": 24
+  },
+  {
+    "league": "La Liga",
+    "match": "Espanyol vs Bar\u00e7a",
+    "date": "2027-01-02 20:00 UTC",
+    "date_key": "2027-01-02",
+    "home_team": "Espanyol",
+    "away_team": "Bar\u00e7a",
+    "home_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 0.6,
+      "total_avg": 1.8,
+      "form_str": "W-D-D-D-W",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 60,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.2
+    },
+    "away_form": {
+      "avg_scored": 3.4,
+      "avg_conceded": 0.6,
+      "total_avg": 4.0,
+      "form_str": "W-W-W-W-W",
+      "last5_goals": "17 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.6,
+      "avg_conceded_ht": 0.0
+    },
+    "home_pos": "10th (21pts)",
+    "away_pos": "1th (51pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.8,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 4
+    },
+    "exp_total": 2.54,
+    "exp_home": 0.84,
+    "exp_away": 1.7,
+    "over25": 47,
+    "over45": 11,
+    "btts": 46,
+    "correct_scores": [
+      {
+        "score": "0-1",
+        "pct": 13.4
+      },
+      {
+        "score": "0-2",
+        "pct": 11.4
+      },
+      {
+        "score": "1-1",
+        "pct": 11.2
+      },
+      {
+        "score": "1-2",
+        "pct": 9.6
+      },
+      {
+        "score": "0-0",
+        "pct": 7.9
+      }
+    ],
+    "exp_ht_total": 0.98,
+    "over05_ht": 62,
+    "over15_ht": 26,
+    "btts_fh": 13
   }
 ]
