@@ -1,151 +1,5 @@
 [
   {
-    "league": "Primeira Liga",
-    "match": "Sporting CP vs Estoril Praia",
-    "date": "2026-12-22 20:45 UTC",
-    "date_key": "2026-12-22",
-    "home_team": "Sporting CP",
-    "away_team": "Estoril Praia",
-    "home_form": {
-      "avg_scored": 1.8,
-      "avg_conceded": 1.2,
-      "total_avg": 3.0,
-      "form_str": "W-D-W-L-D",
-      "last5_goals": "9 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.8
-    },
-    "away_form": {
-      "avg_scored": 0.8,
-      "avg_conceded": 2.2,
-      "total_avg": 3.0,
-      "form_str": "W-D-L-L-L",
-      "last5_goals": "4 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 40,
-      "avg_scored_ht": 0.2,
-      "avg_conceded_ht": 1.0
-    },
-    "home_pos": "3th (30pts)",
-    "away_pos": "18th (6pts)",
-    "h2h": {
-      "n_matches": 15,
-      "avg_goals": 2.8,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 0
-    },
-    "exp_total": 3.12,
-    "exp_home": 2.2,
-    "exp_away": 0.92,
-    "over25": 60,
-    "over45": 21,
-    "btts": 53,
-    "correct_scores": [
-      {
-        "score": "2-0",
-        "pct": 10.7
-      },
-      {
-        "score": "2-1",
-        "pct": 9.8
-      },
-      {
-        "score": "1-0",
-        "pct": 9.7
-      },
-      {
-        "score": "1-1",
-        "pct": 8.9
-      },
-      {
-        "score": "3-0",
-        "pct": 7.9
-      }
-    ],
-    "exp_ht_total": 1.07,
-    "over05_ht": 66,
-    "over15_ht": 29,
-    "btts_fh": 16
-  },
-  {
-    "league": "Primeira Liga",
-    "match": "Braga vs Acad. Viseu",
-    "date": "2026-12-22 18:45 UTC",
-    "date_key": "2026-12-22",
-    "home_team": "Braga",
-    "away_team": "Acad. Viseu",
-    "home_form": {
-      "avg_scored": 2.0,
-      "avg_conceded": 1.2,
-      "total_avg": 3.2,
-      "form_str": "L-W-D-W-W",
-      "last5_goals": "10 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 40,
-      "blank_pct": 0,
-      "avg_scored_ht": 0.4,
-      "avg_conceded_ht": 0.6
-    },
-    "away_form": {
-      "avg_scored": 1.0,
-      "avg_conceded": 1.6,
-      "total_avg": 2.6,
-      "form_str": "D-L-L-L-W",
-      "last5_goals": "5 scored in last 5",
-      "n_games": 5,
-      "clean_sheet_pct": 0,
-      "blank_pct": 20,
-      "avg_scored_ht": 0.0,
-      "avg_conceded_ht": 0.8
-    },
-    "home_pos": "7th (21pts)",
-    "away_pos": "8th (21pts)",
-    "h2h": {
-      "n_matches": 8,
-      "avg_goals": 2.62,
-      "home_wins": 0,
-      "away_wins": 0,
-      "draws": 2
-    },
-    "exp_total": 2.92,
-    "exp_home": 1.9,
-    "exp_away": 1.02,
-    "over25": 56,
-    "over45": 17,
-    "btts": 54,
-    "correct_scores": [
-      {
-        "score": "1-1",
-        "pct": 10.4
-      },
-      {
-        "score": "1-0",
-        "pct": 10.2
-      },
-      {
-        "score": "2-1",
-        "pct": 9.9
-      },
-      {
-        "score": "2-0",
-        "pct": 9.7
-      },
-      {
-        "score": "3-1",
-        "pct": 6.3
-      }
-    ],
-    "exp_ht_total": 0.8,
-    "over05_ht": 55,
-    "over15_ht": 19,
-    "btts_fh": 9
-  },
-  {
     "league": "Premier League",
     "match": "Everton vs Sunderland",
     "date": "2026-12-26 15:00 UTC",
@@ -477,7 +331,7 @@
       "away_wins": 0,
       "draws": 4
     },
-    "exp_total": 2.47,
+    "exp_total": 2.46,
     "exp_home": 1.23,
     "exp_away": 1.24,
     "over25": 45,
@@ -498,7 +352,7 @@
       },
       {
         "score": "0-0",
-        "pct": 8.4
+        "pct": 8.5
       },
       {
         "score": "1-2",
@@ -531,18 +385,18 @@
     },
     "away_form": {
       "avg_scored": 2.0,
-      "avg_conceded": 1.2,
-      "total_avg": 3.2,
-      "form_str": "L-W-D-W-W",
+      "avg_conceded": 1.6,
+      "total_avg": 3.6,
+      "form_str": "W-L-W-D-W",
       "last5_goals": "10 scored in last 5",
       "n_games": 5,
-      "clean_sheet_pct": 40,
+      "clean_sheet_pct": 20,
       "blank_pct": 0,
-      "avg_scored_ht": 0.4,
+      "avg_scored_ht": 0.6,
       "avg_conceded_ht": 0.6
     },
     "home_pos": "17th (9pts)",
-    "away_pos": "7th (21pts)",
+    "away_pos": "5th (24pts)",
     "h2h": {
       "n_matches": 15,
       "avg_goals": 2.6,
@@ -550,38 +404,184 @@
       "away_wins": 0,
       "draws": 2
     },
-    "exp_total": 3.19,
-    "exp_home": 1.01,
-    "exp_away": 2.18,
-    "over25": 62,
-    "over45": 22,
-    "btts": 56,
+    "exp_total": 3.36,
+    "exp_home": 1.21,
+    "exp_away": 2.16,
+    "over25": 65,
+    "over45": 25,
+    "btts": 62,
     "correct_scores": [
       {
         "score": "1-2",
-        "pct": 9.9
-      },
-      {
-        "score": "0-2",
-        "pct": 9.8
+        "pct": 9.7
       },
       {
         "score": "1-1",
-        "pct": 9.1
-      },
-      {
-        "score": "0-1",
         "pct": 9.0
       },
       {
+        "score": "0-2",
+        "pct": 8.1
+      },
+      {
+        "score": "0-1",
+        "pct": 7.5
+      },
+      {
         "score": "1-3",
-        "pct": 7.2
+        "pct": 7.0
       }
     ],
-    "exp_ht_total": 1.14,
-    "over05_ht": 68,
-    "over15_ht": 32,
+    "exp_ht_total": 1.28,
+    "over05_ht": 72,
+    "over15_ht": 37,
+    "btts_fh": 22
+  },
+  {
+    "league": "Primeira Liga",
+    "match": "Porto vs CD Nacional",
+    "date": "2026-12-28 20:45 UTC",
+    "date_key": "2026-12-28",
+    "home_team": "Porto",
+    "away_team": "CD Nacional",
+    "home_form": {
+      "avg_scored": 2.6,
+      "avg_conceded": 1.6,
+      "total_avg": 4.2,
+      "form_str": "W-W-W-D-W",
+      "last5_goals": "13 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 1.0,
+      "avg_conceded": 1.2,
+      "total_avg": 2.2,
+      "form_str": "D-W-L-W-W",
+      "last5_goals": "5 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.6
+    },
+    "home_pos": "1th (43pts)",
+    "away_pos": "11th (17pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.27,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 1
+    },
+    "exp_total": 3.22,
+    "exp_home": 1.97,
+    "exp_away": 1.26,
+    "over25": 62,
+    "over45": 22,
+    "btts": 62,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 9.8
+      },
+      {
+        "score": "2-1",
+        "pct": 9.7
+      },
+      {
+        "score": "1-0",
+        "pct": 7.8
+      },
+      {
+        "score": "2-0",
+        "pct": 7.7
+      },
+      {
+        "score": "3-1",
+        "pct": 6.3
+      }
+    ],
+    "exp_ht_total": 1.29,
+    "over05_ht": 72,
+    "over15_ht": 37,
     "btts_fh": 19
+  },
+  {
+    "league": "Primeira Liga",
+    "match": "Gil Vicente vs Arouca",
+    "date": "2026-12-28 18:45 UTC",
+    "date_key": "2026-12-28",
+    "home_team": "Gil Vicente",
+    "away_team": "Arouca",
+    "home_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 1.4,
+      "total_avg": 2.8,
+      "form_str": "W-L-L-W-W",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 0.8,
+      "avg_conceded": 1.2,
+      "total_avg": 2.0,
+      "form_str": "D-D-L-D-L",
+      "last5_goals": "4 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.6
+    },
+    "home_pos": "6th (24pts)",
+    "away_pos": "7th (23pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.53,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 7
+    },
+    "exp_total": 2.33,
+    "exp_home": 1.3,
+    "exp_away": 1.03,
+    "over25": 41,
+    "over45": 9,
+    "btts": 47,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 13.0
+      },
+      {
+        "score": "1-0",
+        "pct": 12.6
+      },
+      {
+        "score": "0-1",
+        "pct": 10.1
+      },
+      {
+        "score": "0-0",
+        "pct": 9.7
+      },
+      {
+        "score": "2-1",
+        "pct": 8.5
+      }
+    ],
+    "exp_ht_total": 0.82,
+    "over05_ht": 56,
+    "over15_ht": 20,
+    "btts_fh": 11
   },
   {
     "league": "La Liga",
