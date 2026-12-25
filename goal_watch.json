@@ -1166,5 +1166,151 @@
     "over05_ht": 62,
     "over15_ht": 26,
     "btts_fh": 13
+  },
+  {
+    "league": "Bundesliga",
+    "match": "Dortmund vs Mainz",
+    "date": "2027-01-08 19:30 UTC",
+    "date_key": "2027-01-08",
+    "home_team": "Dortmund",
+    "away_team": "Mainz",
+    "home_form": {
+      "avg_scored": 1.6,
+      "avg_conceded": 1.4,
+      "total_avg": 3.0,
+      "form_str": "L-W-W-W-L",
+      "last5_goals": "8 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 1.8,
+      "avg_conceded": 2.2,
+      "total_avg": 4.0,
+      "form_str": "D-L-W-W-L",
+      "last5_goals": "9 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 1.4
+    },
+    "home_pos": "3th (30pts)",
+    "away_pos": "12th (17pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.07,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 3
+    },
+    "exp_total": 3.42,
+    "exp_home": 1.89,
+    "exp_away": 1.53,
+    "over25": 66,
+    "over45": 26,
+    "btts": 67,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 9.5
+      },
+      {
+        "score": "2-1",
+        "pct": 8.9
+      },
+      {
+        "score": "1-2",
+        "pct": 7.2
+      },
+      {
+        "score": "2-2",
+        "pct": 6.8
+      },
+      {
+        "score": "1-0",
+        "pct": 6.2
+      }
+    ],
+    "exp_ht_total": 2.03,
+    "over05_ht": 87,
+    "over15_ht": 60,
+    "btts_fh": 33
+  },
+  {
+    "league": "Eredivisie",
+    "match": "Twente vs Sittard",
+    "date": "2027-01-08 19:00 UTC",
+    "date_key": "2027-01-08",
+    "home_team": "Twente",
+    "away_team": "Sittard",
+    "home_form": {
+      "avg_scored": 2.2,
+      "avg_conceded": 1.4,
+      "total_avg": 3.6,
+      "form_str": "W-L-W-W-D",
+      "last5_goals": "11 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 0.6
+    },
+    "away_form": {
+      "avg_scored": 0.6,
+      "avg_conceded": 1.0,
+      "total_avg": 1.6,
+      "form_str": "L-L-D-L-W",
+      "last5_goals": "3 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 0.2
+    },
+    "home_pos": "4th (33pts)",
+    "away_pos": "7th (24pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.93,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2
+    },
+    "exp_total": 2.47,
+    "exp_home": 1.53,
+    "exp_away": 0.94,
+    "over25": 45,
+    "over45": 10,
+    "btts": 48,
+    "correct_scores": [
+      {
+        "score": "1-0",
+        "pct": 13.0
+      },
+      {
+        "score": "1-1",
+        "pct": 12.2
+      },
+      {
+        "score": "2-0",
+        "pct": 9.9
+      },
+      {
+        "score": "2-1",
+        "pct": 9.3
+      },
+      {
+        "score": "0-0",
+        "pct": 8.5
+      }
+    ],
+    "exp_ht_total": 0.61,
+    "over05_ht": 46,
+    "over15_ht": 13,
+    "btts_fh": 7
   }
 ]
