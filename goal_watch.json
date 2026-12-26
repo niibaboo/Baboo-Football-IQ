@@ -1312,5 +1312,443 @@
     "over05_ht": 46,
     "over15_ht": 13,
     "btts_fh": 7
+  },
+  {
+    "league": "Bundesliga",
+    "match": "Stuttgart vs Augsburg",
+    "date": "2027-01-09 14:30 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "Stuttgart",
+    "away_team": "Augsburg",
+    "home_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 2.2,
+      "total_avg": 3.6,
+      "form_str": "L-W-L-L-D",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 1.2
+    },
+    "away_form": {
+      "avg_scored": 2.8,
+      "avg_conceded": 1.4,
+      "total_avg": 4.2,
+      "form_str": "W-L-W-W-W",
+      "last5_goals": "14 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 1.0
+    },
+    "home_pos": "13th (17pts)",
+    "away_pos": "6th (21pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.47,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 1
+    },
+    "exp_total": 4.03,
+    "exp_home": 1.31,
+    "exp_away": 2.73,
+    "over25": 77,
+    "over45": 38,
+    "btts": 68,
+    "correct_scores": [
+      {
+        "score": "1-2",
+        "pct": 8.6
+      },
+      {
+        "score": "1-3",
+        "pct": 7.8
+      },
+      {
+        "score": "0-2",
+        "pct": 6.6
+      },
+      {
+        "score": "1-1",
+        "pct": 6.3
+      },
+      {
+        "score": "0-3",
+        "pct": 6.0
+      }
+    ],
+    "exp_ht_total": 1.96,
+    "over05_ht": 86,
+    "over15_ht": 58,
+    "btts_fh": 34
+  },
+  {
+    "league": "Eredivisie",
+    "match": "Sparta vs Excelsior",
+    "date": "2027-01-09 15:30 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "Sparta",
+    "away_team": "Excelsior",
+    "home_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 2.8,
+      "total_avg": 4.0,
+      "form_str": "W-L-D-L-L",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 0,
+      "blank_pct": 20,
+      "avg_scored_ht": 0.2,
+      "avg_conceded_ht": 1.4
+    },
+    "away_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 1.2,
+      "total_avg": 2.6,
+      "form_str": "L-W-W-W-L",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.0,
+      "avg_conceded_ht": 0.4
+    },
+    "home_pos": "15th (16pts)",
+    "away_pos": "11th (20pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.73,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 1
+    },
+    "exp_total": 3.28,
+    "exp_home": 1.15,
+    "exp_away": 2.13,
+    "over25": 64,
+    "over45": 23,
+    "btts": 60,
+    "correct_scores": [
+      {
+        "score": "1-2",
+        "pct": 9.8
+      },
+      {
+        "score": "1-1",
+        "pct": 9.2
+      },
+      {
+        "score": "0-2",
+        "pct": 8.5
+      },
+      {
+        "score": "0-1",
+        "pct": 8.0
+      },
+      {
+        "score": "1-3",
+        "pct": 7.0
+      }
+    ],
+    "exp_ht_total": 1.6,
+    "over05_ht": 80,
+    "over15_ht": 48,
+    "btts_fh": 19
+  },
+  {
+    "league": "Bundesliga",
+    "match": "Frankfurt vs Schalke",
+    "date": "2027-01-09 14:30 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "Frankfurt",
+    "away_team": "Schalke",
+    "home_form": {
+      "avg_scored": 1.6,
+      "avg_conceded": 1.8,
+      "total_avg": 3.4,
+      "form_str": "L-D-W-D-W",
+      "last5_goals": "8 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 0,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 1.2,
+      "avg_conceded": 2.2,
+      "total_avg": 3.4,
+      "form_str": "W-W-L-L-D",
+      "last5_goals": "6 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.8,
+      "avg_conceded_ht": 0.8
+    },
+    "home_pos": "8th (20pts)",
+    "away_pos": "16th (13pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 2.53,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 3
+    },
+    "exp_total": 3.24,
+    "exp_home": 1.85,
+    "exp_away": 1.38,
+    "over25": 63,
+    "over45": 23,
+    "btts": 63,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 10.1
+      },
+      {
+        "score": "2-1",
+        "pct": 9.3
+      },
+      {
+        "score": "1-0",
+        "pct": 7.3
+      },
+      {
+        "score": "1-2",
+        "pct": 7.0
+      },
+      {
+        "score": "2-0",
+        "pct": 6.8
+      }
+    ],
+    "exp_ht_total": 1.57,
+    "over05_ht": 79,
+    "over15_ht": 47,
+    "btts_fh": 30
+  },
+  {
+    "league": "Bundesliga",
+    "match": "1. FC K\u00f6ln vs Freiburg",
+    "date": "2027-01-09 14:30 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "1. FC K\u00f6ln",
+    "away_team": "Freiburg",
+    "home_form": {
+      "avg_scored": 2.4,
+      "avg_conceded": 1.2,
+      "total_avg": 3.6,
+      "form_str": "D-W-L-W-D",
+      "last5_goals": "12 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.6,
+      "avg_conceded_ht": 0.8
+    },
+    "away_form": {
+      "avg_scored": 2.0,
+      "avg_conceded": 1.0,
+      "total_avg": 3.0,
+      "form_str": "W-W-D-D-W",
+      "last5_goals": "10 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 0,
+      "avg_scored_ht": 1.2,
+      "avg_conceded_ht": 0.4
+    },
+    "home_pos": "11th (17pts)",
+    "away_pos": "2th (30pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.2,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 2
+    },
+    "exp_total": 3.13,
+    "exp_home": 1.59,
+    "exp_away": 1.54,
+    "over25": 61,
+    "over45": 21,
+    "btts": 63,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 10.7
+      },
+      {
+        "score": "2-1",
+        "pct": 8.5
+      },
+      {
+        "score": "1-2",
+        "pct": 8.3
+      },
+      {
+        "score": "1-0",
+        "pct": 6.9
+      },
+      {
+        "score": "0-1",
+        "pct": 6.7
+      }
+    ],
+    "exp_ht_total": 1.91,
+    "over05_ht": 85,
+    "over15_ht": 57,
+    "btts_fh": 38
+  },
+  {
+    "league": "Eredivisie",
+    "match": "Zwolle vs Utrecht",
+    "date": "2027-01-09 17:45 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "Zwolle",
+    "away_team": "Utrecht",
+    "home_form": {
+      "avg_scored": 0.8,
+      "avg_conceded": 1.0,
+      "total_avg": 1.8,
+      "form_str": "L-L-D-D-W",
+      "last5_goals": "4 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 20,
+      "blank_pct": 60,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.6
+    },
+    "away_form": {
+      "avg_scored": 1.4,
+      "avg_conceded": 2.0,
+      "total_avg": 3.4,
+      "form_str": "D-W-L-W-L",
+      "last5_goals": "7 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.6,
+      "avg_conceded_ht": 0.8
+    },
+    "home_pos": "14th (17pts)",
+    "away_pos": "13th (19pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.67,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 7
+    },
+    "exp_total": 2.57,
+    "exp_home": 1.35,
+    "exp_away": 1.21,
+    "over25": 47,
+    "over45": 12,
+    "btts": 52,
+    "correct_scores": [
+      {
+        "score": "1-1",
+        "pct": 12.6
+      },
+      {
+        "score": "1-0",
+        "pct": 10.4
+      },
+      {
+        "score": "0-1",
+        "pct": 9.3
+      },
+      {
+        "score": "2-1",
+        "pct": 8.5
+      },
+      {
+        "score": "0-0",
+        "pct": 7.7
+      }
+    ],
+    "exp_ht_total": 1.23,
+    "over05_ht": 71,
+    "over15_ht": 35,
+    "btts_fh": 21
+  },
+  {
+    "league": "Eredivisie",
+    "match": "Willem II vs Ajax",
+    "date": "2027-01-09 19:00 UTC",
+    "date_key": "2027-01-09",
+    "home_team": "Willem II",
+    "away_team": "Ajax",
+    "home_form": {
+      "avg_scored": 0.6,
+      "avg_conceded": 1.0,
+      "total_avg": 1.6,
+      "form_str": "L-D-W-D-L",
+      "last5_goals": "3 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 40,
+      "blank_pct": 40,
+      "avg_scored_ht": 0.4,
+      "avg_conceded_ht": 0.4
+    },
+    "away_form": {
+      "avg_scored": 2.0,
+      "avg_conceded": 0.4,
+      "total_avg": 2.4,
+      "form_str": "D-W-W-D-W",
+      "last5_goals": "10 scored in last 5",
+      "n_games": 5,
+      "clean_sheet_pct": 60,
+      "blank_pct": 20,
+      "avg_scored_ht": 1.4,
+      "avg_conceded_ht": 0.2
+    },
+    "home_pos": "18th (8pts)",
+    "away_pos": "2th (36pts)",
+    "h2h": {
+      "n_matches": 15,
+      "avg_goals": 3.33,
+      "home_wins": 0,
+      "away_wins": 0,
+      "draws": 1
+    },
+    "exp_total": 2.14,
+    "exp_home": 0.6,
+    "exp_away": 1.54,
+    "over25": 36,
+    "over45": 7,
+    "btts": 35,
+    "correct_scores": [
+      {
+        "score": "0-1",
+        "pct": 18.1
+      },
+      {
+        "score": "0-2",
+        "pct": 13.9
+      },
+      {
+        "score": "0-0",
+        "pct": 11.8
+      },
+      {
+        "score": "1-1",
+        "pct": 10.9
+      },
+      {
+        "score": "1-2",
+        "pct": 8.4
+      }
+    ],
+    "exp_ht_total": 1.09,
+    "over05_ht": 66,
+    "over15_ht": 30,
+    "btts_fh": 14
   }
 ]
